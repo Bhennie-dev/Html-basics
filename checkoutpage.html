@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout Page</title>
+  </head>
+  <body>
+    <body>
+      <h1>CheckOut</h1>
+      <section>
+        <h2>Your Cart</h2>
+        <img
+          src="/images/bananapancake.jpg"
+          width="100%"
+          alt="Baked Pancake with honey drips"
+        />
+      </section>
+      <section>
+        <h2>Payment Information</h2>
+        <form>
+          <label for="card-name"> Name : </label>
+          <input
+            type="text"
+            id="card-name"
+            name="card-name"
+            aria-required="true"
+          /><br />
+          <label for="card-number">Card:</label>
+          <input
+            type="number"
+            id="card-number"
+            name="card-number"
+            aria-required="true"
+          /><br />
+          <label for="cvv">CVV:</label>
+          <input type="number" id="cvv" aria-required="true" /><br />
+          <label for="expiry-date">Expiry-Date:</label>
+          <input type="date" id="expiry-date" />
+        </form>
+      </section>
+      <section>
+        <button name="send">Pay</button>
+      </section>
+      <footer>
+        <p>Secured by Paystack, your info is safe.</p>
+      </footer>
+    </body>
+  </body>
+</html>

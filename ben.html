@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Live Date and Time</title>
+  </head>
+  <body>
+    <p id="datetime"></p>
+
+    <script>
+      function updateTime() {
+        const now = new Date();
+        document.getElementById("datetime").innerHTML = now.toLocaleString();
+      }
+
+      setInterval(updateTime, 2000);
+    </script>
+  </body>
+</html>
